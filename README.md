@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # NL2SQL Chatbot with Vanna AI 2.0
 
 This project implements a Natural Language to SQL (NL2SQL) chatbot using Vanna AI 2.0, FastAPI, and SQLite. Users can ask questions in plain English and receive SQL query results, summaries, and visualizations from a clinic management database.
@@ -148,3 +149,6 @@ project/
 - SQL queries are validated to ensure only safe SELECT statements are executed.
 - The agent learns from successful interactions to improve future query generation.
 - All data is stored locally in SQLite; no external databases required.
+=======
+# -CogninestAI_Assignment
+>>>>>>> 8afd2cf78b8bbdc1f24e5e2743e37c4399e5a199
